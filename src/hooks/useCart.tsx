@@ -136,7 +136,7 @@ export function CartProvider({ children }: { children: ReactNode }) {
             if (onlyBfcmKit) {
                 return {
                     success: false,
-                    message: "20% BFCM offer is already applied to the Flower Press Kit and cannot be combined with another promotional discount.",
+                    message: "20% Cyber Monday offer is already applied to the Flower Press Kit and cannot be combined with another promotional discount.",
                 };
             }
             setDiscountCode(normalized);
