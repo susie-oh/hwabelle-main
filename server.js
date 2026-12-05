@@ -1,4 +1,5 @@
 import express from 'express';
+import compression from 'compression';
 import path from 'path';
 import { fileURLToPath } from 'url';
 
@@ -9,6 +10,7 @@ const app = express();
 const port = process.env.PORT || 8080;
 
 app.disable('x-powered-by');
+app.use(compression());
 
 const securityHeaders = {
   'Strict-Transport-Security': 'max-age=31536000',
